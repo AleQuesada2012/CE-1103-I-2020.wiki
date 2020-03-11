@@ -1,0 +1,68 @@
+ Se aclararon algunas dudas sobre la tarea, se puede correr la tarea en el mismo equipo, deben ser dos aplicaciones aparte, mientras una se ejecute como cliente y como cliente servidor, aclaraciones sobre la fecha de entrega de la primera tarea.
+-inicio de la vista de temas en clase-
+Las Clases
+los métodos son operaciones que generan cambios a los atributos de los objetos
+definen la interfaz de un objeto, por ejemplo, los pedales de un auto son parte de su interfaz; también, todo aquello que está hecho para que yo interactúe con el auto. Yo no debería poder hacer nada que no haya sido definido en esa interfaz.
+lo bueno es que no se tiene que interactuar directamente con el motor del auto para hacerlo ir más rápido o más lento.
+por tanto, la interfaz me permite saber qué se puede hacer con el objeto, y facilitar mi interacción con ello.
+
+El auto esconde su complejidad y sólo permite usar la interfaz para comprenderlo/ interactuar.
+Los métodos son mensajes enviados a un objeto específico.
+spike.bark() para que un perro ladre (i.e)
+spike.sit() y así. 
+
+Instancia
+lo que toca después de haber preparado el molde (en el ejemplo de los cupcakes).
+De qué tipo van a ser los cupcakes? sabor? chocolate o vainilla?
+instanciación es la creación de un objeto a partir de un molde (en este paradigma, la clase). O sea, que yo creo el cupcake a partir del molde para cpckes que ya había definido.
+El objeto y la instancia son lo mismo. La instancia se refiere a un objeto creado usando una clase. Cada instancia es una entidad separada. Por lo tanto, un cambio en una instancia no afecta otras instancias de la misma clase.
+Los método son ejecutados en una instancia específica.
+Si x persona tiene dos carros de la misma fábrica (creados con la misma plantilla), y conduce uno, al acelerarlo, no va a hacer que el otro sufra algún efecto (al menos directamente).
+abstraer un perro le da detalles no tan exactos: nombre, peso, color, nivel de agresividad, soonandsoforth.
+Clase perro: nombre, edad, peso agresividad. Métodos: ladrar, hacerse el muerto, rodar y atacar.
+spike: 1,2kg,media
+Spot: 2,12kg,baja
+devil: 4,20kg,altas
+
+Herencia
+en la vida real existe la jerarquía, por ejemplo un árbol genético
+animales: divididos en aves y mamíferos
+aves: divididas en pingüino y loro
+mamífero: divididos en perro, ballena y humano.
+Hay cosas en las que son similares (por lo que pueden usar lo mismo todos como animales), pero también hay algo que lo diferencia, por lo que los pájaros y los mamíferos tienen algo que no les permite programarse de la misma forma. No puede haber herencia si no puedo asegurar que haya algo que los diferencie.
+en OOP, las clases pueden compartir atributos y métodos usando herencia. 
+Esto aclara que las clases se pueden relacionar con otras clases en una relación padre-hijo.
+la clase padre se llama clase base o superclase.
+la clase hija se llama clase derivada o subclase.
+La subclase, aparte de simplemente heredar los métodos, puede modificar métodos de la clase padre, o añadir métodos nuevos.
+la herencia es una buena forma de reutilizar código. Al inicio será difícil pero eventualmente es natural.
+Se debe usar cuando es realmente necesario… la herramienta correcta para el problema correcto.
+La herencia es un tipo de relación.
+Polimorfismo.
+está bastante relacionado a herencia. No puede existir polimorfismo sin herencia.
+permite tratar a diferentes objetos como si fueran lo mismo. 
+Una subclase puede modificar los métodos que hereda de la padre. Esto se llama sobreescritura. Modificar el código interno de un método que yo heredé de un padre.
+se definió un método abstracto: es el que en una clase padre se define pero no tiene un funcionamiento, hasta que una clase hija le define el funcionamiento. El opuesto es el método concreto.
+por ejemplo, la clase Ave tiene el método putEgg. Todas las subclases heredan el mismo método con el mismo código. Pero la forma en la que un pingüino y un loro ponen un huevo pueden ser muy diferentes.
+Si la clase pingüino y la clase perico pueden cambiar el putEgg heredado para su naturaleza particular, es polimorfismo.
+Herencia + Sobreescritura = Polimorfismo.
+sobrecarga y sobreescritura son cosas diferentes, la sobrecarga es la capacidad de, en una misma clase, tener dos o más métodos con el mismo nombre, pero con diferentes atributos o parámetros (cantidad o tipo de).
+modularidad:
+permite hacer un agrupamiento lógico de abstracciones relacionadas.
+*a partir de una abstracción genero una clase, de la que se genera un objeto que es lo mismo que una instancia.*
+Cada grupo es un módulo reutilizable, que puede usarse desde diferentes módulos y clases.
+
+Esto evita el “copy-paste” de código que se necesita reutilizar
+
+con la modularidad se aplica el “divide y vencerás”
+es una buena práctica el empacar lógica en diferentes módulos
+diferentes lenguajes tienen esta característica pero se llama de formas diferentes.
+
+Se conoce como (write once, run anywhere)
+tiene definición técnica y simple, la técnica es la especificación que se le da al programa de software
+los programas hechos en java no interactúan directamente con el hardware, se comunican por medio de esta JVM 
+el byteCode es algo que provoca que los códigos en java no se compilen. En vez de generar un código compilado, se genera el ByteCode, este es el “native code”.
+Java API
+esta se compone de muchos paquetes que contienen funcionalidades útiles. 
+JRE es un Java Runtime Environment, este contiene la JVM y librerías adicionales.
+Java Development kit (JDK) trae JRE, JVM y el generador de bytecode. 
