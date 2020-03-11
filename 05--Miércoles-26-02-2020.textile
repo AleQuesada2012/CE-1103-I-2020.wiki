@@ -1,0 +1,87 @@
+Diagramas de Clases y patrones de diseño
+¿Qué hacemos cuando recibimos la especificación del proyecto?
+-Se programa de una
+-planeo todo muy bien
+-hacer un balance entre programar y planear las cosas
+
+Mucha gente se va directo a programar, diciendo que lo de estar diseñando y planeando es perder el tiempo.
+¿tiene este método muchos riesgos? Tiene, altas probabilidades de fallar.
+Esto es para gente “del grupo selecto”, los que sin mucho estudio pueden desarrollar algo que les dé dinero y todo eso, para nosotros, que la mayoría no pertenecemos a esto, debemos tener cierta planeación.
+Se ve un ejemplo de un baño donde la puerta no se diseñó bien y tuvo que cortarse para poder abrirla. También, un diseño rápido de una casa comparado con unos planos que especifican las puertas, los cuartos y todos los aspectos que caracterizan a un diseño profesional.
+para ingenieros en computadores…
+-Hay muchas formas de hacer nuestro trabajo
+-Metodologías de gestión de trabajos.
+-metodologías de desarrollo
+-estándares y frameworks
+-”empaparse de las buenas prácticas”
+-herramientas
+Hay cosas que separan a un ingeniero del niño prodigio que estaba programando en su cuarto…
+
+En este tema nos enfocamos en dos cosas: Diagrama de clases y patrones de diseño.
+el diagrama de clase, como lo explicaron los compañeros, es como un árbol que nos dice qué se conecta con qué de las clases, o la conexión entre ellas.
+
+antes de meternos en detalles, se necesita:
+-una pequeña noción de UML (Unified Modeling Language)
+-lenguaje estándar para escribir planos de software
+Utilizar el UML nos acerca más al método profesional y estándar al crear artefactos durante el SDLC (Software Development Life Cycle).
+hay que pensar en UML como una notación formal para ingenieros en software.
+Justo como los dibujos de una casa en un plano se pueden entender por cualquier arquitecto, UML se puede entender por cualquier ingeniero de software.
+-Una vez que entró el OOP- paradigm, muchas técnicas de modelado de objetos emergieron. Entre 1989 y 1994 existían al menos 50 métodos orientados a la programación de objetos.
+En medio de este caos, habían tres métodos más utilizados: 
+-Booch
+OOSE (Object Oriented Software Engineering)
+OMT (Object Modeling Technique)
+cada uno con su debilidad y su fortaleza.
+
+Los autores de estos métodos intentaron unificar estas técnicas en un sólo lenguaje de modelado. 
+Grady Booch, Ivar Jacobson y James Rumbaugh crearon un consorcio de UML; muchas compañías se incorporaron al consorcio, tales como: HP, IBM, Oracle, Unisys, Texas Instruments, Microsoft, entre otras.
+*existen lenguajes para diseñar, y para modelar software, por aparte, son conceptos diferentes.*
+
+En 1996 se lanzó la primera versión de UML
+Actualmente, el OMG (Object Management Group) es el que le da mantenimiento al estándar UML.
+
+Por qué modelamos software? (modelar es crear diagramas o modelos que me ayuden a implementar la solución a la que voy a llegar).
+Es porque queremos construir un buen software, entonces:
+-construimos modelos para comunicar la estructura deseada y el comportamiento del sistema.
+-Construimos modelos para visualizar y controlar la arquitectura del sistema.
+-para comprender mejor el sistema que estamos diseñando.
+-también, para controlar los riesgos(atenderlos e identificarlos).
+No es lo mismo construir la casa de un perro, que un rascacielos.
+
+A final de cuentas, modelamos porque es una técnica de ingeniería bien aceptada, se utiliza en otras áreas de la ingeniería, construcción, electrónica, sociología y economía.
+Un modelo es una idea conceptual (o simplificación de la solución) que será implementada. Abstracción
+
+UML  está compuesto por tres tipos de modelos:
+Funcional
+Objetos
+Dinámico
+Cada modelo se compone por un set de diagramas
+Uno de los más comunes es el diagrama de clases (que es el que estamos tratando en este tema)
+
+Diagrama de Clase
+también conocido como “vista estática”
+Este diagrama captura la estructura del objeto o los objetos. Incluye todas las estructuras de datos y las operaciones sobre estos.
+No contiene información relacionada al comportamiento dinámico.
+Una clase se representa como:
+el nombre de la clase, los atributos con sus tipos, y luego las operaciones
+Un rectángulo. 
+-------------
+SUBSCRIPTION
+---------------
+series: String
+priceCategory: Category
+number: Integer
+cost(): Money
+-----------------
+reserve (series: String, level, SeatLevel)
+cancel()
+-------------------------
+En un diagrama de clases se puede establecer múltiples tipos de relaciones entre ellas. 
+Asociación: describe la conexión entre las instancias de clases
+
+generalización es una relación de herencia, con el triángulo apuntando a “la clase padre”
+Ahora, son más importantes la de dependencia, asociación y generalización que es herencia.
+existe la relación binaria, porque es entre dos clases, también hay reflexivas, que es una clase relacionada consigo misma.
+cuando haya relación de asociación, se debe poner un verbo para explicar cómo se asocian.
+la multiplicidad cuantifica la relación. 
+*Tarea Moral para el jueves, diferencia entre composición y agregación en una relación de asociación en UML*
