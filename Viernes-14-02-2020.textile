@@ -1,0 +1,64 @@
+Repasamos que naturalmente, los humanos podemos pensar en términos de objetos
+Ejemplificando con un carro:
+-tiene llantas, color, cantidad de puertas, tipo de combustible, caro… todo esto son sólamente características o atributos del auto, pero no su funcionalidad… el auto puede acelerar, frenar dar una vuelta, poner música, conectarse a internet (todo esto respecto al comportamiento del auto).
+Ejemplificando con una casa:
+¿Puede ser “puertas” un atributo de la casa? No, porque si es un atributo, tiene que existir la forma en la que se le asigne un valor al atributo, o sea, la cantidad de puertas, o el tamaño… sólamente “puertas”, son objetos que interactúan con otros objetos; en este caso, la casa es el objeto grande que interactúa con objetos más pequeños
+“si yo en un quiz pregunto la relación entre una casa y las puertas, es de objeto entre objeto”. Si es cantidad, color de las puertas, altura de, esas variables lo hacen un atributo de la casa, porque ese atributo es variable.
+Palabras importantes: atributos y comportamientos. Todo objeto puede ser descrito con estas dos palabras. 
+Aprendemos de los objetos al observar sus atributos y su comportamiento.
+
+Mencionamos los ingredientes necesarios para hornear un queque, huevos, mezcla, cuchara, horno, agua, al igual que la manera o el orden en el que se mezclan los ingredientes. Al ver una imagen de la relación entre los ingredientes, se ve el “algoritmo” que conecta los ingredientes para llegar al queque.
+Se necesitan huevos, pero ¿de qué tipo? ¿qué hacer con el huevo? ¿romperlo, rodarlo, hervirlo?
+-este ejemplo funciona para analogar la manera de resolver un problema en la vida real. Este paradigma es tal vez el más sencillo de comprender y de utilizar para solucionar un problema. La diferencia es que en la vida real no nos detenemos a pensar en los atributos y el comportamiento de los objetos, usualmente es algo implícito en el proceso.
+Según estos ejemplos, la OOP es tan fácil como hacerlo en la vida real.
+¿Qué es un paradigma?
+un patrón, modelo de hacer algo.
+en nuestro aspecto laboral (Computer Science), es un estilo fundamental de programación, funciona como una forma de construir la estructura y los elementos de los programas. Básicamente, la forma en que el lenguaje “ve” el mundo.
+
+Realizamos una actividad en la que el grupo se dividió los diferentes paradigmas (funcional,imperativo, lógico,o-o) para explicarlos frente a la clase, qué hace el paradigma para solucionar problemas, y ejemplos de lenguajes para esos paradigmas
+Apuntes de lo que los compañeros explicaron:
+el funcional: resuelve problemas por medio de funciones a las que se le da una entrada, lo opera y retorna resultados con base en la entrada.
+*El mundo se modela con matemáticas y teoría de funciones. lenguajes: Scheme, Lisp, F#.
+First-class citizen? “an entity that supports all the operations generally available to other entities such as variables” 
+el imperativo: se basa en dar órdenes dadas al procesador y a la memoria, se modela el mundo a través de pasos, comandos y estructuras. Las estructuras son los first-class citizens. Lenguajes: C, C++, PHP.
+El lógico: SE modela el mundo como axiomas, reglas de inferencia, queries, las reglas son la first-class citizens, Prolog es el lenguaje de ejemplo.
+POO: java, c#, c++, SmallTalk, se modela el mundo en objetos y sus atributos. 
+Es el paradigma más exitoso porque se asemeja más a la realidad humana.
+
+
+Programación Orientada a Objetos (OOP)
+Se diseñan y construyen programas bajo este paradigma. Se modela el software como si estuviéramos tratando de solucionar un problema en la vida real. Se definen los atributos y el comportamiento de un arreglo de objetos que interactúan entre sí, para así solucionar el problema.
+Conceptos Importantes:
+Abstracción
+Encapsulación
+Clases
+Atributo
+Método
+Instancia
+Herencia
+Polimorfismo
+se debe buscar los conceptos y aplicarlos al lenguaje de programación.
+
+
+para explicar la abstracción, pensamos primero en el arte… Vimos una pintura de Picasso(conocido por el arte abstracto)... trataba de transmitir la forma en que él interpreta el mundo. La abstracción se relaciona a la palabra interpretación o representación. En sí, es representar algo.
+La abstracción es una representación inexacta de la realidad. Esto se refiere a que la pintura del artista refleja algo a lo que no necesariamente se asemeja.
+
+La abstracción es la capacidad de los humanos para crear representaciones de la realidad, estas omiten detalles para permitir que la complejidad de los problemas sea manejable.
+Se deben excluir detalles que no son relevantes para el problema a resolver, y enfocarse en lo que realmente importa. El profesor dio un ejemplo que utiliza un simulador de conducción en el que se esquivan obstáculos, en este ejemplo, se descartó el freno pues no era importante para el problema, que era el juego, así que ni siquiera se dedicó el tiempo para entender la funcionalidad del freno, simplemente se descarta. 
+¿Cómo se aplica esto a la OOP?
+La abstracción permite definir objetos que representan conceptos abstractos, elaborar una tarea específica, cambiar su estado y comunicarse con otros objetos. Programar en OOP es como crear una pintura abstracta.
+
+Encapsulación
+la OOP envuelve los atributos y su comportamiento (operaciones, métodos) y los convierte en objetos. 
+Una entidad contiene atributos y comportamiento, entidades son objetos. 
+Atributos y objetos se pueden ver como un bloque de memoria.
+
+Los objetos también tienen la propiedad de esconder información, pueden esconder los detalles de la implementación de ellos mismos, a otros objetos.  Por esto es que la interacción entre objetos debe darse entre interfaces bien definidas.
+Se usó un microondas para la encapsulación, yo no soy el que sabe cómo el microondas está calentando la comida o qué circuitos usa, sólo sé qué condiciones le doy para que el mismo horno se encargue de calentar la comida.
+
+¿Qué es una clase?
+Es un molde, lo ejemplificamos con el molde de un cupcake, este molde define cómo se debería ver el cupcake una vez que esté listo, pero no define al cupcake como tal. La información del cupcake como el sabor, color y todo eso, se sabe por el cupcake, pero el molde da la forma. Siguiendo el ejemplo del molde de cupcake, el molde no es lo que se come, no debería serlo, el molde lo que hace es ayudar a crear los objetos (cakes) que se van a comer.
+en OOP las clases definen los atributos y los métodos (comportamiento) que el objeto tendrá. La clase es como un plano para instanciar un nuevo objeto basado en la clase. Cómo se crea una clase nueva?
+Se deben definir los atributos y los métodos que los objetos basados en esa clase, tendrán. El atributo es elemento de datos de la clase. Por ejemplo un carro, tiene atributos como vel. max., capacidad máxima de fuel. Ambos podrían tomarse como integers y pueden mantener exactamente un valor en un momento dado.
+
+Se piensa de un atributo como una variable que está enlazada al objeto. Por ejemplo, ambos carros tienen diferentes velocidades máximas. Ambos son autos, pero sus atributos “TopSpeed” es diferente para cada uno. Son objetos independientes. 
