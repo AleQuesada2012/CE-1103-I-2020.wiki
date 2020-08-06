@@ -32,3 +32,5 @@ Características:
 * Un nodo tiene máximo dos hijos
 * Los dos hijos se llaman izquierdo y derecho
 * Si el elemento del hijo izquierdo es menor al padre, y el derecho mayor al padre, se llama árbol binario de **búsqueda**
+* Se puede desbalancear el árbol dependiendo del orden de inserción.
+* Se pueden implementar con arreglos o estructuras enlazadas.
