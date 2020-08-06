@@ -1,9 +1,9 @@
 Se realizó el quiz 8.
 ## Expression Trees /Árboles de Expresión
 es un árbol binario con las propiedades:
--> Cada hoja es un operando
--> Cada subtree es una subexpresión, cuya raíz es un operador.
---> Se usan mucho en compiladores.
+* Cada hoja es un operando
+* Cada subtree es una subexpresión, cuya raíz es un operador.
+* Se usan mucho en compiladores.
 
 ### Cómo se lee un árbol de expresión?
 existen los órdenes de infix, prefix, y postfix.
